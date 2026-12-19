@@ -1,0 +1,3 @@
+Spotter = Jae Ale
+Teammates = Jerome Hunter, Jorune Simpkins, Charles Brown, Daniel Cockerill
+Days + Times when your team meets = Wednesdays @ 7pm-8:30pm
